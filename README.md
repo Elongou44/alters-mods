@@ -50,7 +50,7 @@ DLCStorageMultiplier : 1
 - `RadarOverlay/`（exe 由 `radar.py` 用 PyInstaller 打包，源码随附）
 - `DLCStorageMultiplier/`
 
-可以随意使用、修改、分发，无需署名。
+以上三项采用 [MIT License](LICENSE)，可自由使用、修改、分发。
 
 ### 衍生作品
 
