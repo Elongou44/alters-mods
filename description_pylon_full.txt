@@ -1,0 +1,36 @@
+Triples the power range of the transport pylons - the poles that carry
+electricity across the map. Vanilla range is 100 units; this pak sets it
+to 300, so you need one third of the poles for the same coverage.
+
+INSTALLATION
+Extract the three files into:
+...\The Alters\TheAlters\Content\Paks\~mods\
+Create the ~mods folder if it does not exist. No UE4SS required.
+
+SCOPE
+Applies to the transport pylon blueprint, which is used across the whole
+game, so it also applies on DLC maps.
+
+GAME UPDATES
+This replaces a cooked asset, so it is tied to the game build it was made
+for. Zen assets are addressed by chunk IDs, and those change whenever the
+game is patched. If an update breaks this mod, the pak needs to be rebuilt -
+check back here for an updated file before reporting it as broken.
+
+UNINSTALL
+Delete the three files. Range returns to vanilla immediately.
+
+
+【中文说明】
+
+把传送塔的供电范围提升到 3 倍。原版 100 单位，本 pak 设为 300。
+
+安装：把三个文件解压到 ...\The Alters\TheAlters\Content\Paks\~mods\
+（没有该文件夹就新建）。不需要 UE4SS。
+
+适用范围：改的是全游戏通用的传送塔蓝图，DLC 地图同样生效。
+
+关于更新：替换的是已烘焙资产，与制作时的游戏版本绑定。游戏打补丁后
+chunk id 会变，mod 可能失效，需要重新打包。反馈前请先看有没有更新文件。
+
+卸载：删除三个文件即可。

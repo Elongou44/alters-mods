@@ -1,0 +1,46 @@
+Keeps the flashlight battery from draining. The battery bar stays full no
+matter how long you keep the light on.
+
+Only the energy cost per second is set to 0. Light radius, brightness,
+battery capacity and everything else stay vanilla.
+
+REQUIREMENTS
+UE4SS (tested on v4.0.0). Without it the mod does nothing.
+
+INSTALLATION
+1. Install UE4SS into ...\The Alters\TheAlters\Binaries\Win64\
+2. Extract this archive into ...\ue4ss\Mods\
+   Result: ue4ss\Mods\FlashlightNoDrain\Scripts\main.lua
+3. Open ue4ss\Mods\mods.txt and ADD one line at the end:
+   FlashlightNoDrain : 1
+   Do not replace the whole file - keep the other mods listed.
+4. Start the game. The console prints:
+   [NoDrain] Flashlight No Drain loaded
+
+SCOPE
+Base game, no DLC required. Modifies one property on P9ExplorationConfig;
+if another mod edits the same property, whichever runs last wins.
+Safe to enable or disable at any time. No save data is touched.
+
+UNINSTALL
+Delete the folder and remove its line from mods.txt.
+
+
+【中文说明】
+
+手电电量不再消耗，电量条保持满格。只把每秒耗电量设为 0，照明半径、
+亮度、电池容量等其他参数全部保持原版。
+
+前置：需要 UE4SS（v4.0.0 测试通过）。
+
+安装：
+1. UE4SS 装到 ...\The Alters\TheAlters\Binaries\Win64\
+2. 本压缩包解压到 ...\ue4ss\Mods\
+3. 在 ue4ss\Mods\mods.txt 末尾【追加】一行：FlashlightNoDrain : 1
+   （不要整个文件覆盖）
+4. 启动游戏，控制台出现 [NoDrain] Flashlight No Drain loaded
+
+适用范围：本体游戏，不需要 DLC，任意存档可用。只改一个属性，与其他
+改同一属性的 mod 冲突时后加载者生效。可随时启用停用，不写存档。
+
+卸载：删除文件夹并从 mods.txt 移除对应行。

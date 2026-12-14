@@ -1,0 +1,13 @@
+Subject: Permission to publish a compatibility rebuild of Extended Pylon Range
+
+Hi madcat2k4,
+
+Your Extended Pylon Range mod stopped working after a recent game update - the cooked assets no longer match the current game version.
+
+I rebuilt the x2 (100%) file with retoc against the current game version so it works again, and also made an x3 (300%) variant by changing the range values (9000 -> 13500).
+
+I would like to upload this to Nexus as a compatibility update plus the x3 option. I would credit you as the original author, link to your mod page (mod 31), and include your original Readme in the archive. It will not be sold or monetised in any way.
+
+Is this okay with you? If you would rather I did not publish it, I will not.
+
+Thanks for making the original mod, and for your time.

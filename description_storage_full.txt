@@ -1,0 +1,79 @@
+Raises the capacity of the four DLC storage tanks. The multiplier is a
+single number at the top of the script - pick whichever you want.
+
+  Tank                      Vanilla   x5     x10    x15    x20
+  PhasedRapidium Tank         200     1000   2000   3000   4000
+  Organics Tank               300     1500   3000   4500   6000
+  Proxylium Tank              200     1000   2000   3000   4000
+  Megafluid Tank              200     1000   2000   3000   4000
+
+Capacity is written into the blueprint default object at runtime, so tanks
+you already built update immediately - no rebuild, no save editing.
+
+REQUIREMENTS
+- UE4SS (tested on v4.0.0)
+- The Alters DLC. Without it the four blueprint classes do not exist and
+  the mod silently does nothing.
+
+INSTALLATION
+1. Install UE4SS into ...\The Alters\TheAlters\Binaries\Win64\
+2. Extract one of the archives into ...\ue4ss\Mods\
+   Result: ue4ss\Mods\DLCStorageMultiplier\Scripts\main.lua
+3. Open ue4ss\Mods\mods.txt and ADD one line at the end:
+   DLCStorageMultiplier : 1
+   Do not replace the whole file - keep the other mods listed.
+4. Start the game and load a save with DLC tanks built. Console prints:
+   [StorageMul] DLC Storage Multiplier loaded (x15)
+   [StorageMul] BP_Storage_RapidiumSoda_C  200 -> 3000
+
+CHOOSING A MULTIPLIER
+Either download the preset you want, or open Scripts\main.lua and edit:
+   local MULTIPLIER = 15
+Any number works, including decimals (2.5 = x2.5). Save the file; the mod
+reloads within seconds, no game restart needed.
+Install only one package. If you previously installed an older version
+named "DLCStoragesx15", delete that folder first.
+
+SCOPE
+The four DLC tanks only. The base game's large / medium / small storages
+use different blueprints and are not touched.
+
+VERIFICATION STATUS
+- DLC save: confirmed working, all four tanks show the new capacity.
+- Values written are absolute, so switching multiplier mid-save works both
+  ways (up and down).
+
+UNINSTALL
+Delete the folder and remove its line from mods.txt. Tanks return to vanilla
+capacity on the next game start. Resources already stored above the vanilla
+cap are not deleted, but you cannot add more until back under the limit.
+
+
+【中文说明】
+
+提升 DLC 四个储罐的容量。倍率是脚本顶部的一个数字，想用多少改多少。
+
+  储罐                        原版    x5     x10    x15    x20
+  相位储罐（PhasedRapidium）   200    1000   2000   3000   4000
+  有机物储罐（Organics）       300    1500   3000   4500   6000
+  拟气储罐（Proxylium）        200    1000   2000   3000   4000
+  巨流体储罐（Megafluid）      200    1000   2000   3000   4000
+
+容量写入蓝图默认对象，运行时生效。已建好的罐体立即更新，不需要重建，
+也不需要改存档。
+
+前置：UE4SS（v4.0.0）+ DLC。没有 DLC 时这四个蓝图类不存在，mod 静默无效。
+
+安装：
+1. UE4SS 装到 ...\The Alters\TheAlters\Binaries\Win64\
+2. 选一个压缩包解压到 ...\ue4ss\Mods\
+3. 在 ue4ss\Mods\mods.txt 末尾【追加】：DLCStorageMultiplier : 1
+4. 启动游戏，载入已建有 DLC 储罐的存档
+
+选择倍率：直接下载想要的预设包，或改 Scripts\main.lua 里的
+local MULTIPLIER = 15（支持小数）。保存后几秒内自动重载。
+只装一个包；如果之前装过旧版 DLCStoragesx15，请先删掉那个文件夹。
+
+适用范围：仅四个 DLC 罐体。本体的大/中/小通用仓库不修改。
+
+卸载：删除文件夹并从 mods.txt 移除对应行，下次启动恢复原版容量。

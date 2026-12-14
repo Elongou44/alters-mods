@@ -1,0 +1,81 @@
+Radar Overlay
+================================================================
+
+【中文说明】
+
+一个 2D 雷达小地图叠加层：白色箭头显示你的位置和朝向，红点是附近
+的异常，绿色菱形是 DLC 采集样本。地图跟随视角旋转，滚轮缩放。
+
+安装
+1. 先安装 UE4SS（v4.0.0 测试通过）。
+2. 解压本压缩包到：
+   ...\The Alters\TheAlters\Binaries\Win64\ue4ss\Mods\
+   解压后应有：
+   RadarOverlay\Scripts\main.lua
+   RadarOverlay\RadarOverlay.exe
+3. 在 ue4ss\Mods\mods.txt 末尾【追加】一行：
+   RadarOverlay : 1
+   不要覆盖整个文件，其他 mod 的行要保留。
+4. 启动游戏并载入存档，雷达窗口自动打开。
+
+操作
+   F8            切换鼠标穿透 / 编辑模式
+   滚轮          缩放（编辑模式下）
+   拖动标题栏    移动窗口（编辑模式下）
+   点击模式标签  切换朝向朝上 / 北向朝上
+   Shift + 点 ×  彻底退出
+
+默认鼠标穿透，所有点击都会传给游戏。按 F8 才能操作窗口。
+
+注意
+- 不需要安装 Python，exe 已自带运行环境。
+- Windows Defender 可能误报 exe。把该文件夹加入排除列表即可；
+  源码 radar.py 随包附上，可以自行检查。
+- 只显示当前已加载世界里的异常和样本。
+- 不修改游戏文件，不写存档。
+
+卸载
+删除 RadarOverlay 文件夹，并从 mods.txt 移除对应行。
+
+================================================================
+
+ENGLISH
+----------------------------------------------------------------
+
+A 2D radar overlay: white arrow shows your position and facing,
+red dots are nearby anomalies, green diamonds are DLC collectibles.
+The map rotates with your view and zooms with the mouse wheel.
+
+REQUIREMENTS
+- UE4SS (tested on v4.0.0)
+- Windows. No Python installation needed.
+
+INSTALLATION
+1. Install UE4SS into ...\The Alters\TheAlters\Binaries\Win64\
+2. Extract this archive into ...\ue4ss\Mods\
+   You should get:
+   RadarOverlay\Scripts\main.lua
+   RadarOverlay\RadarOverlay.exe
+3. Add one line to the END of ue4ss\Mods\mods.txt:
+   RadarOverlay : 1
+   Do not replace the whole file - keep other mods listed.
+4. Start the game and load a save. The radar opens automatically.
+
+CONTROLS
+   F8            toggle mouse pass-through / edit mode
+   Mouse wheel   zoom (edit mode)
+   Drag title    move window (edit mode)
+   Click mode    heading-up / north-up toggle
+   Shift+click X quit completely
+
+Mouse pass-through is on by default - all clicks go to the game.
+Press F8 to interact with the window.
+
+NOTES
+- If Windows Defender flags the exe, add the folder to exclusions.
+  The exe is an unmodified PyInstaller build; source radar.py included.
+- Only anomalies/samples in the loaded world are shown.
+- No game files modified, no save data touched.
+
+UNINSTALL
+Delete the RadarOverlay folder and remove its line from mods.txt.
